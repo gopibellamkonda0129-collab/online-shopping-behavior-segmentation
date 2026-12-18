@@ -7,7 +7,7 @@ This project performs exploratory segmentation of Amazon customer behavior surve
 Can customer survey responses be segmented into interpretable behavioral groups using unsupervised clustering?
 
 ## Dataset
-- `archive (15).zip` containing `Amazon Customer Behavior Survey.csv` (602 rows, 23 columns; one duplicate column name removed during cleaning)
+- `Amazon Customer Behavior Survey.csv` (602 rows, 23 columns; one duplicate column name removed during cleaning). Local archive used during execution; raw archive not committed to GitHub.
 - Source noted in materials: Kaggle (swathiunnikrishnan / Amazon consumer Behaviour Dataset)
 
 ## Method
@@ -34,5 +34,5 @@ jupyter nbconvert --to notebook --execute shopping_behavior_segmentation.ipynb -
 - Low silhouette = overlapping segments; clusters are exploratory only.
 
 ## Authorship / attribution
-- Original folder: `Yeshwanth`. Original proposal materials were present in the folder; portfolio code/documentation was prepared by Gopi Bellamkonda.
+- Original proposal/report materials were present locally; portfolio code/documentation was prepared by Gopi Bellamkonda.
 - Author: **Gopi Bellamkonda**. See `CONTRIBUTION_STATEMENT.md`.
